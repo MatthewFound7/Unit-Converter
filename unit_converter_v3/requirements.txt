@@ -1,0 +1,2 @@
+# Runtime dependencies for the app.
+# None needed: the app uses only the Python standard library (tkinter, etc.).
